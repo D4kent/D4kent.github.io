@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "fr.d4kent.pulsar",
+      "sha256_cert_fingerprints": ["08:EB:1C:64:1B:50:85:55:63:E3:C1:5A:EA:43:BC:EB:A4:AE:26:98:5C:AB:96:30:AB:F9:22:85:B1:CF:18:1A"]
+    }
+  }
+]
